@@ -12,6 +12,12 @@ chore(project-name): what changed?
 
 refactor(project-name): what changed?
 
+#### Реальний приклад
+
+feat(host): add main empty pages
+
+fix(code-review): editor bug on click;
+
 #### Де:
 
 `feat` - новий функціонал;
